@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" id="Camada_1" viewBox="0 0 120.4 118.51">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #ded4e8;
+      }
+
+      .cls-2 {
+        fill: #fff;
+      }
+
+      .cls-3 {
+        fill: #212121;
+      }
+
+      .cls-4 {
+        fill: #fbff7a;
+      }
+
+      .cls-5 {
+        fill: url(#linear-gradient);
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1="15.06" y1="-20.27" x2="237.35" y2="174.29" gradientUnits="userSpaceOnUse">
+      <stop offset=".07" stop-color="#dad5c0"></stop>
+      <stop offset=".18" stop-color="#cbc6b3"></stop>
+      <stop offset=".4" stop-color="#a3a091"></stop>
+      <stop offset=".7" stop-color="#65635b"></stop>
+      <stop offset="1" stop-color="#212121"></stop>
+    </linearGradient>
+  </defs>
+  <path class="cls-4" d="M30.43,67.79v-8.54H9.08c-4.64,0-8.41,3.76-8.41,8.41v50.19l14.88-14.65h51.12c4.64,0,8.41-3.77,8.41-8.41v-18.59h-36.24c-4.64,0-8.41-3.76-8.41-8.41Z"></path>
+  <path class="cls-5" d="M111.32.66H38.84c-4.64,0-8.41,3.76-8.41,8.41v50.19h36.24c4.64,0,8.41,3.76,8.41,8.41v8.54h26.79l17.86,17.58V9.07c0-4.64-3.76-8.41-8.41-8.41Z"></path>
+  <path class="cls-3" d="M66.67,59.26H30.43v8.54c0,4.64,3.76,8.41,8.41,8.41h36.24v-8.54c0-4.64-3.76-8.41-8.41-8.41Z"></path>
+  <circle class="cls-1" cx="60.2" cy="38.38" r="4.2"></circle>
+  <circle class="cls-4" cx="75.08" cy="38.38" r="4.2"></circle>
+  <circle class="cls-2" cx="89.96" cy="38.38" r="4.2"></circle>
+</svg>

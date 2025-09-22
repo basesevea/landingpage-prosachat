@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" id="Camada_1" viewBox="0 0 120.4 118.51">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #ded4e8;
+      }
+
+      .cls-2 {
+        fill: #bad2b5;
+      }
+
+      .cls-3 {
+        fill: #fff;
+      }
+
+      .cls-4 {
+        fill: #212121;
+      }
+
+      .cls-5 {
+        fill: #fbff7a;
+      }
+
+      .cls-6 {
+        fill: url(#linear-gradient);
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1="-10.94" y1="-19.99" x2="176.4" y2="159.77" gradientUnits="userSpaceOnUse">
+      <stop offset=".07" stop-color="#dad5c0"></stop>
+      <stop offset=".18" stop-color="#cbc6b3"></stop>
+      <stop offset=".4" stop-color="#a3a091"></stop>
+      <stop offset=".7" stop-color="#65635b"></stop>
+      <stop offset="1" stop-color="#212121"></stop>
+    </linearGradient>
+  </defs>
+  <rect class="cls-6" x=".67" y=".66" width="119.06" height="95.22" rx="5.74" ry="5.74"></rect>
+  <rect class="cls-2" x="14.65" y="40.3" width="7.65" height="25"></rect>
+  <rect class="cls-3" x="27.51" y="27.41" width="7.65" height="37.89"></rect>
+  <rect class="cls-1" x="40.37" y="15.31" width="7.65" height="49.99"></rect>
+  <rect class="cls-5" x="56.37" y="34.48" width="7.65" height="91.09" transform="translate(-19.83 140.23) rotate(-90)"></rect>
+  <rect class="cls-4" x="56.37" y="84.26" width="7.65" height="59.53" transform="translate(-53.83 174.23) rotate(-90)"></rect>
+  <g>
+    <path class="cls-5" d="M80.52,15.31c-13.8,0-25,11.19-25,25s11.19,25,25,25,25-11.19,25-25h-25V15.31Z"></path>
+    <path class="cls-1" d="M80.52,15.31v25h25c0-13.8-11.19-25-25-25Z"></path>
+  </g>
+</svg>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" id="Camada_1" viewBox="0 0 120.4 118.51">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #ded4e8;
+      }
+
+      .cls-2 {
+        fill: #acdd9f;
+      }
+
+      .cls-3 {
+        fill: #fff;
+      }
+
+      .cls-4 {
+        fill: #212121;
+      }
+
+      .cls-5 {
+        fill: #fbff7a;
+      }
+
+      .cls-6 {
+        fill: url(#linear-gradient);
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1="15.84" y1="1.57" x2="133.43" y2="164.33" gradientUnits="userSpaceOnUse">
+      <stop offset=".03" stop-color="#dad5c0"></stop>
+      <stop offset=".14" stop-color="#d4cfbb"></stop>
+      <stop offset=".29" stop-color="#c3bfac"></stop>
+      <stop offset=".46" stop-color="#a8a595"></stop>
+      <stop offset=".64" stop-color="#838075"></stop>
+      <stop offset=".83" stop-color="#53524c"></stop>
+      <stop offset="1" stop-color="#212121"></stop>
+    </linearGradient>
+  </defs>
+  <rect class="cls-1" x="48.45" y="7.43" width="23.5" height="8.03"></rect>
+  <path class="cls-6" d="M78.42,7.43v14.5h-36.45V7.43h-19.68c-1.79,0-3.24,1.45-3.24,3.24v104.62c0,1.79,1.45,3.24,3.24,3.24h75.8c1.79,0,3.24-1.45,3.24-3.24V10.66c0-1.79-1.45-3.24-3.24-3.24h-19.68Z"></path>
+  <rect class="cls-4" x="41.97" width="6.47" height="7.43"></rect>
+  <rect class="cls-4" x="71.95" width="6.47" height="7.43"></rect>
+  <polygon class="cls-3" points="78.42 21.93 78.42 7.43 71.95 7.43 71.95 15.45 48.45 15.45 48.45 7.43 41.97 7.43 41.97 21.93 78.42 21.93"></polygon>
+  <path class="cls-5" d="M78.63,37.54h-16.94l4.99-4.99-4.58-4.58-12.8,12.8,12.8,12.8,4.58-4.58-4.99-4.99h16.94c4.36,0,7.92,3.55,7.92,7.92s-3.55,7.92-7.92,7.92h-29.72c-7.93,0-14.39,6.45-14.39,14.39v7.26h6.47v-7.26c0-4.36,3.55-7.92,7.92-7.92h29.72c7.93,0,14.39-6.45,14.39-14.39s-6.45-14.39-14.39-14.39Z"></path>
+  <polygon class="cls-2" points="93.02 80.52 88.44 75.95 83.8 80.58 79.17 75.95 74.59 80.52 79.23 85.16 74.59 89.8 79.17 94.37 83.8 89.74 88.44 94.37 93.02 89.8 88.38 85.16 93.02 80.52"></polygon>
+  <polygon class="cls-4" points="46.97 94.23 42.39 89.65 37.76 94.29 33.12 89.65 28.55 94.23 33.18 98.86 28.55 103.5 33.12 108.08 37.76 103.44 42.39 108.08 46.97 103.5 42.33 98.86 46.97 94.23"></polygon>
+  <circle class="cls-1" cx="37.76" cy="40.77" r="8.33"></circle>
+</svg>

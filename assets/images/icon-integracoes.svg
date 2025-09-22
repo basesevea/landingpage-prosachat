@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" id="Camada_1" viewBox="0 0 120.4 119.05">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #ded4e8;
+      }
+
+      .cls-2 {
+        fill: #acdd9f;
+      }
+
+      .cls-3 {
+        fill: #fff;
+      }
+
+      .cls-4 {
+        fill: #fbff7a;
+      }
+
+      .cls-5 {
+        fill: url(#linear-gradient);
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1="20.51" y1=".77" x2="122.9" y2="131.14" gradientUnits="userSpaceOnUse">
+      <stop offset=".07" stop-color="#dad5c0"></stop>
+      <stop offset=".18" stop-color="#cbc6b3"></stop>
+      <stop offset=".4" stop-color="#a3a091"></stop>
+      <stop offset=".7" stop-color="#65635b"></stop>
+      <stop offset="1" stop-color="#212121"></stop>
+    </linearGradient>
+  </defs>
+  <circle class="cls-1" cx="93.62" cy="25.56" r="11.88"></circle>
+  <circle class="cls-3" cx="26.77" cy="25.56" r="11.88"></circle>
+  <circle class="cls-4" cx="93.62" cy="93.49" r="11.88"></circle>
+  <circle class="cls-2" cx="26.77" cy="93.49" r="11.88"></circle>
+  <circle class="cls-4" cx="59.82" cy="11.87" r="11.88"></circle>
+  <circle class="cls-1" cx="12.55" cy="59.14" r="11.88"></circle>
+  <circle class="cls-2" cx="107.85" cy="59.9" r="11.88"></circle>
+  <circle class="cls-1" cx="60.58" cy="107.18" r="11.88"></circle>
+  <path class="cls-3" d="M33.67,60.06c.28,14.41,12.05,26.01,26.53,26.01v-26.01h-26.53Z"></path>
+  <path class="cls-4" d="M60.2,32.98c-14.66,0-26.54,11.88-26.54,26.54,0,.18,0,.35.01.53h26.53v-27.08Z"></path>
+  <path class="cls-5" d="M60.2,32.98v53.09c14.48,0,26.25-11.6,26.53-26.01,0-.18.01-.35.01-.53,0-14.66-11.88-26.54-26.54-26.54Z"></path>
+</svg>

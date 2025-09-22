@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" id="Camada_1" viewBox="0 0 120.09 118.2">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #ded4e8;
+      }
+
+      .cls-2 {
+        fill: url(#linear-gradient-2);
+      }
+
+      .cls-3 {
+        fill: #acdd9f;
+      }
+
+      .cls-4 {
+        fill: #fff;
+      }
+
+      .cls-5 {
+        fill: url(#linear-gradient-4);
+      }
+
+      .cls-6 {
+        fill: url(#linear-gradient-3);
+      }
+
+      .cls-7 {
+        fill: url(#linear-gradient-5);
+      }
+
+      .cls-8 {
+        fill: #212121;
+      }
+
+      .cls-9 {
+        fill: #fbff7a;
+      }
+
+      .cls-10 {
+        fill: url(#linear-gradient);
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1="-54.74" y1="-78.14" x2="154.77" y2="133.29" gradientUnits="userSpaceOnUse">
+      <stop offset=".07" stop-color="#dad5c0"></stop>
+      <stop offset=".18" stop-color="#cbc6b3"></stop>
+      <stop offset=".4" stop-color="#a3a091"></stop>
+      <stop offset=".7" stop-color="#65635b"></stop>
+      <stop offset="1" stop-color="#212121"></stop>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="-50.79" y1="-82.05" x2="158.72" y2="129.38" xlink:href="#linear-gradient"></linearGradient>
+    <linearGradient id="linear-gradient-3" x1="-14.04" y1="-44.97" x2="195.46" y2="166.46" xlink:href="#linear-gradient"></linearGradient>
+    <linearGradient id="linear-gradient-4" x1="-30.32" y1="-39.42" x2="149.4" y2="141.95" xlink:href="#linear-gradient"></linearGradient>
+    <linearGradient id="linear-gradient-5" x1="-30.32" y1="-10.12" x2="149.4" y2="171.25" xlink:href="#linear-gradient"></linearGradient>
+  </defs>
+  <polygon class="cls-10" points="74.93 29.78 74.93 .53 .52 .53 .52 29.82 45.16 29.82 45.16 29.78 74.93 29.78"></polygon>
+  <polygon class="cls-9" points="45.16 44.47 .52 44.47 .52 59.12 45.16 59.08 45.16 44.47"></polygon>
+  <polygon class="cls-3" points="45.16 73.77 .52 73.77 .52 88.42 45.16 88.38 45.16 73.77"></polygon>
+  <polygon class="cls-8" points="74.93 29.78 74.93 29.82 45.16 29.82 45.16 44.47 74.93 44.47 74.93 59.08 119.57 59.08 119.57 29.78 74.93 29.78"></polygon>
+  <rect class="cls-2" x="45.16" y="29.78" width="29.76" height=".04"></rect>
+  <rect class="cls-6" x="45.16" y="29.78" width="29.76" height=".04"></rect>
+  <rect class="cls-5" x="45.16" y="44.47" width="29.76" height="14.61"></rect>
+  <rect class="cls-3" x="45.16" y="44.47" width="29.76" height="14.61"></rect>
+  <polygon class="cls-1" points="74.93 73.77 74.93 88.38 119.57 88.38 119.57 73.73 74.93 73.77"></polygon>
+  <rect class="cls-7" x="45.16" y="73.77" width="29.76" height="14.61"></rect>
+  <rect class="cls-9" x="45.16" y="73.77" width="29.76" height="14.61"></rect>
+  <rect class="cls-4" x="45.16" y="103.03" width="74.41" height="14.65"></rect>
+</svg>

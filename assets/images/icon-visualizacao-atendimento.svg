@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" id="Camada_1" viewBox="0 0 120.4 118.51">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #ded4e8;
+      }
+
+      .cls-2 {
+        fill: url(#linear-gradient-2);
+      }
+
+      .cls-3 {
+        fill: #bad2b5;
+      }
+
+      .cls-4 {
+        fill: #fff;
+      }
+
+      .cls-5 {
+        fill: #212121;
+      }
+
+      .cls-6 {
+        fill: #fbff7a;
+      }
+
+      .cls-7 {
+        fill: url(#linear-gradient);
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1="-121.98" y1="-68.36" x2="379.93" y2="162.15" gradientUnits="userSpaceOnUse">
+      <stop offset=".07" stop-color="#dad5c0"></stop>
+      <stop offset=".18" stop-color="#cbc6b3"></stop>
+      <stop offset=".4" stop-color="#a3a091"></stop>
+      <stop offset=".7" stop-color="#65635b"></stop>
+      <stop offset="1" stop-color="#212121"></stop>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="21.65" y1="35.99" x2="176.73" y2="134.32" xlink:href="#linear-gradient"></linearGradient>
+  </defs>
+  <rect class="cls-7" x=".67" y=".66" width="119.06" height="29.3"></rect>
+  <rect class="cls-1" x=".67" y="88.56" width="29.3" height="29.3" rx="14.65" ry="14.65"></rect>
+  <path class="cls-6" d="M78.31,53.27v-8.66H.67v29.3h36.67s-.02-.03-.03-.04c9.36-12.46,24.24-20.53,41-20.6Z"></path>
+  <path class="cls-5" d="M78.52,53.26c-.07,0-.14,0-.21,0v9.27c6.44,0,11.65,5.22,11.65,11.65s-5.22,11.65-11.65,11.65-11.65-5.22-11.65-11.65c0-.1.01-.19.01-.29h-29.33c9.4,12.49,24.34,20.57,41.18,20.57s31.81-8.09,41.21-20.6c-9.4-12.51-24.36-20.6-41.21-20.6Z"></path>
+  <path class="cls-4" d="M78.31,62.54v-9.27c-16.77.07-31.64,8.14-41,20.6,0,.01.02.03.03.04h29.33c.15-6.3,5.3-11.36,11.64-11.36Z"></path>
+  <path class="cls-3" d="M66.67,73.91c0,.1-.01.19-.01.29,0,6.43,5.22,11.65,11.65,11.65s11.65-5.22,11.65-11.65-5.22-11.65-11.65-11.65v11.36h-11.64Z"></path>
+  <path class="cls-2" d="M66.67,73.91h11.64v-11.36c-6.34,0-11.48,5.06-11.64,11.36Z"></path>
+</svg>

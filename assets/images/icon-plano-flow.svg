@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" id="Camada_1" viewBox="0 0 120.4 118.51">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #ded4e8;
+      }
+
+      .cls-2 {
+        fill: #acdd9f;
+      }
+
+      .cls-3 {
+        fill: #fff;
+      }
+
+      .cls-4 {
+        fill: #212121;
+      }
+
+      .cls-5 {
+        fill: #fbff7a;
+      }
+
+      .cls-6 {
+        fill: url(#linear-gradient);
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1="12.54" y1="5.63" x2="181.72" y2="195.99" gradientUnits="userSpaceOnUse">
+      <stop offset=".02" stop-color="#dad5c0"></stop>
+      <stop offset=".32" stop-color="#8f8c7f"></stop>
+      <stop offset=".58" stop-color="#53524c"></stop>
+      <stop offset=".78" stop-color="#2e2e2d"></stop>
+      <stop offset=".88" stop-color="#212121"></stop>
+    </linearGradient>
+  </defs>
+  <path class="cls-6" d="M104.62,14.73V0H15.77v14.73h7.46v89.06h-7.46v14.73h88.85v-14.73h-7.46V14.73h7.46ZM89.8,103.79H30.6V14.73h59.2v89.06Z"></path>
+  <rect class="cls-5" x="37.95" y="7.36" width="44.52" height="7.36"></rect>
+  <rect class="cls-3" x="37.95" y="103.79" width="44.52" height="7.36"></rect>
+  <path class="cls-4" d="M82.47,40.85V14.73h-44.52v26.12c0,6.79,3.04,12.87,7.83,16.95.91.77.91,2.15,0,2.92-4.79,4.08-7.83,10.16-7.83,16.95v26.12h44.52v-26.12c0-6.79-3.04-12.87-7.83-16.95-.91-.77-.91-2.15,0-2.92,4.79-4.08,7.83-10.16,7.83-16.95Z"></path>
+  <path class="cls-1" d="M44.43,33.41v7.44c0,7.43,5.17,13.68,12.1,15.34v10.46h7.36v-10.46c6.93-1.66,12.1-7.91,12.1-15.34v-7.44h-31.56Z"></path>
+  <path class="cls-2" d="M61.65,76.91l1.14,3.52c.31.96,1.21,1.61,2.22,1.61h3.7c1.47,0,2.07,1.88.89,2.74l-2.99,2.17c-.82.59-1.16,1.65-.85,2.61l1.14,3.52c.45,1.39-1.14,2.55-2.33,1.69l-2.99-2.17c-.82-.59-1.93-.59-2.74,0l-2.99,2.17c-1.19.86-2.78-.3-2.33-1.69l1.14-3.52c.31-.96-.03-2.02-.85-2.61l-2.99-2.17c-1.19-.86-.58-2.74.89-2.74h3.7c1.01,0,1.91-.65,2.22-1.61l1.14-3.52c.45-1.39,2.42-1.39,2.88,0Z"></path>
+</svg>

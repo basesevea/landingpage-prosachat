@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" id="Camada_1" viewBox="0 0 120.4 118.51">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #ded4e8;
+      }
+
+      .cls-2 {
+        fill: #acdd9f;
+      }
+
+      .cls-3 {
+        fill: #fff;
+      }
+
+      .cls-4 {
+        fill: #212121;
+      }
+
+      .cls-5 {
+        fill: #fbff7a;
+      }
+
+      .cls-6 {
+        fill: url(#linear-gradient);
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1="14.46" y1="45.33" x2="161.64" y2="184.76" gradientUnits="userSpaceOnUse">
+      <stop offset=".07" stop-color="#dad5c0"></stop>
+      <stop offset=".18" stop-color="#cbc6b3"></stop>
+      <stop offset=".4" stop-color="#a3a091"></stop>
+      <stop offset=".7" stop-color="#65635b"></stop>
+      <stop offset="1" stop-color="#212121"></stop>
+    </linearGradient>
+  </defs>
+  <path class="cls-5" d="M62.15,31.03l27.81,13.69,29.76-14.65L60.2.77.67,30.06l29.76,14.65,27.81-13.69c1.23-.61,2.67-.61,3.9,0Z"></path>
+  <path class="cls-2" d="M89.96,74.01l21.7-10.68c3.29-1.62,3.29-6.31,0-7.93l-21.7-10.68-29.76,14.65,29.76,14.65Z"></path>
+  <path class="cls-2" d="M30.43,44.71l-21.7,10.68c-3.29,1.62-3.29,6.31,0,7.93l21.7,10.68,29.76-14.65-29.76-14.65Z"></path>
+  <path class="cls-4" d="M89.96,44.71l-27.81-13.69c-1.23-.61-2.67-.61-3.9,0l-27.81,13.69,29.76,14.65,29.76-14.65Z"></path>
+  <path class="cls-6" d="M62.15,87.7c-1.23.61-2.67.61-3.9,0l-27.81-13.69L.67,88.66l59.53,29.3,59.53-29.3-29.76-14.65-27.81,13.69Z"></path>
+  <path class="cls-1" d="M62.15,87.7l27.81-13.69-29.76-14.65-29.76,14.65,27.81,13.69c1.23.61,2.67.61,3.9,0Z"></path>
+  <g>
+    <rect class="cls-3" x="108.63" y=".55" width="4.2" height="17.99"></rect>
+    <rect class="cls-3" x="101.07" y="7.45" width="18.65" height="4.2"></rect>
+  </g>
+</svg>
